@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 210" width="900" height="210" role="img" aria-label="A0 能力演进路线：规则与 Skill 沉淀 → 自治实验网络 → 一句话直出产物">
+  <title>A0 能力演进路线</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0B1020"/>
+      <stop offset="0.5" stop-color="#0F172A"/>
+      <stop offset="1" stop-color="#0B1020"/>
+    </linearGradient>
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M30 0H0V30" fill="none" stroke="#1E293B" stroke-width="1" opacity="0.7"/>
+    </pattern>
+    <linearGradient id="card" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#111A2E" stop-opacity="0.95"/>
+      <stop offset="1" stop-color="#0D1320" stop-opacity="0.95"/>
+    </linearGradient>
+    <linearGradient id="rail" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#38BDF8"/>
+      <stop offset="0.5" stop-color="#A78BFA"/>
+      <stop offset="1" stop-color="#34D399"/>
+    </linearGradient>
+    <clipPath id="frame"><rect x="1" y="1" width="898" height="208" rx="18"/></clipPath>
+  </defs>
+  <style>
+    .sans { font-family: 'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Noto Sans CJK SC', sans-serif; }
+    .mono { font-family: 'SF Mono', 'JetBrains Mono', ui-monospace, 'Noto Sans Mono CJK SC', monospace; }
+    @keyframes drift { from { transform: translateX(0); } to { transform: translateX(30px); } }
+    @keyframes flow { from { stroke-dashoffset: 0; } to { stroke-dashoffset: -48; } }
+    @keyframes ring { 0% { r: 14; opacity: .9; } 100% { r: 32; opacity: 0; } }
+    @keyframes beacon { 0%,100% { opacity: .45; } 50% { opacity: 1; } }
+    @keyframes travel { from { offset-distance: 0%; } to { offset-distance: 100%; } }
+    .grid { animation: drift 16s linear infinite; }
+    .flow { stroke-dasharray: 8 8; animation: flow 1.6s linear infinite; }
+    .activeRing { animation: ring 2.6s ease-out infinite; }
+    .r2 { animation-delay: 1.3s; }
+    .beacon { animation: beacon 1.8s ease-in-out infinite; }
+    .pulse { offset-path: path('M60 62 L840 62'); animation: travel 5s linear infinite; }
+    @media (prefers-reduced-motion: reduce) { .grid,.flow,.activeRing,.beacon,.pulse { animation: none; } }
+  </style>
+  <g clip-path="url(#frame)">
+    <rect width="900" height="210" fill="url(#bg)"/>
+    <g class="grid"><rect x="-30" y="0" width="960" height="210" fill="url(#grid)"/></g>
+    <line x1="60" y1="62" x2="840" y2="62" stroke="#1E293B" stroke-width="6" stroke-linecap="round"/>
+    <line x1="60" y1="62" x2="170" y2="62" stroke="#38BDF8" stroke-width="3" stroke-linecap="round" opacity="0.8"/>
+    <line class="flow" x1="170" y1="62" x2="840" y2="62" stroke="url(#rail)" stroke-width="2.5" stroke-linecap="round"/>
+    <circle class="pulse" r="4" fill="#E0F2FE"/>
+    <circle class="pulse" r="9" fill="#38BDF8" opacity="0.25"/>
+    <g>
+      <circle class="activeRing" cx="170" cy="62" r="16" fill="none" stroke="#38BDF8" stroke-width="1.6"/>
+      <circle class="activeRing r2" cx="170" cy="62" r="16" fill="none" stroke="#38BDF8" stroke-width="1.2"/>
+      <circle cx="170" cy="62" r="13" fill="#0B1020" stroke="#38BDF8" stroke-width="2" />
+      <circle class="beacon" cx="170" cy="62" r="5.5" fill="#38BDF8" />
+      <text class="mono" x="170" y="106" text-anchor="middle" font-size="12" letter-spacing="2" fill="#7DD3FC">STAGE 01</text>
+      <text class="sans" x="170" y="136" text-anchor="middle" font-size="20" font-weight="700" fill="#F1F5F9">规则与 Skill 沉淀</text>
+      <rect x="132" y="16" width="76" height="22" rx="11" fill="#0B1220" stroke="#38BDF8" stroke-opacity="0.6"/>
+      <line x1="170" y1="38" x2="170" y2="46" stroke="#38BDF8" stroke-opacity="0.5"/>
+      <circle class="beacon" cx="144" cy="27" r="3.5" fill="#38BDF8"/>
+      <text class="sans" x="153" y="31.5" font-size="11" fill="#7DD3FC">当前进行中</text>
+      <text class="sans" x="170" y="166" text-anchor="middle" font-size="13.5" fill="#94A3B8">结构化规则 + 细粒度指令，</text>
+      <text class="sans" x="170" y="188" text-anchor="middle" font-size="13.5" fill="#94A3B8">夯实可复用 Skill 底座</text>
+    </g>
+    <g>
+      
+      <circle cx="450" cy="62" r="13" fill="#0B1020" stroke="#A78BFA" stroke-width="2" stroke-opacity="0.7"/>
+      <circle  cx="450" cy="62" r="5.5" fill="#A78BFA" opacity="0.75"/>
+      <text class="mono" x="450" y="106" text-anchor="middle" font-size="12" letter-spacing="2" fill="#C4B5FD">STAGE 02</text>
+      <text class="sans" x="450" y="136" text-anchor="middle" font-size="20" font-weight="700" fill="#F1F5F9">自治实验网络</text>
+      
+      <text class="sans" x="450" y="166" text-anchor="middle" font-size="13.5" fill="#94A3B8">接入多服务商与统一计量，</text>
+      <text class="sans" x="450" y="188" text-anchor="middle" font-size="13.5" fill="#94A3B8">自主跑通 A/B 实验闭环</text>
+    </g>
+    <g>
+      
+      <circle cx="730" cy="62" r="13" fill="#0B1020" stroke="#34D399" stroke-width="2" stroke-opacity="0.7"/>
+      <circle  cx="730" cy="62" r="5.5" fill="#34D399" opacity="0.75"/>
+      <text class="mono" x="730" y="106" text-anchor="middle" font-size="12" letter-spacing="2" fill="#6EE7B7">STAGE 03</text>
+      <text class="sans" x="730" y="136" text-anchor="middle" font-size="20" font-weight="700" fill="#F1F5F9">一句话直出产物</text>
+      
+      <text class="sans" x="730" y="166" text-anchor="middle" font-size="13.5" fill="#94A3B8">人只需抛出一个 Idea，</text>
+      <text class="sans" x="730" y="188" text-anchor="middle" font-size="13.5" fill="#94A3B8">A0 端到端完成实验、验证与交付</text>
+    </g>
+  </g>
+  <rect x="1" y="1" width="898" height="208" rx="18" fill="none" stroke="#1E293B" stroke-width="1.5"/>
+</svg>
