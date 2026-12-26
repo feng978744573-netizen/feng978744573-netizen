@@ -1,0 +1,143 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 340" width="900" height="340" role="img" aria-label="智能组织「可衡量 + Looping」自迭代闭环：任务/Idea、A/B 实验、产物交付、可衡量对比、沉淀 Skill">
+  <title>智能组织「可衡量 + Looping」自迭代闭环</title>
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0B1020"/>
+      <stop offset="0.5" stop-color="#0F172A"/>
+      <stop offset="1" stop-color="#0B1020"/>
+    </linearGradient>
+    <radialGradient id="amb" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#38BDF8" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="amb2" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#34D399" stop-opacity="0.14"/>
+      <stop offset="1" stop-color="#34D399" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid2" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M30 0H0V30" fill="none" stroke="#1E293B" stroke-width="1" opacity="0.7"/>
+    </pattern>
+    <linearGradient id="edge2" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#A78BFA" stop-opacity="0.1"/>
+      <stop offset="0.5" stop-color="#A78BFA" stop-opacity="0.85"/>
+      <stop offset="1" stop-color="#34D399" stop-opacity="0.1"/>
+    </linearGradient>
+    <clipPath id="frame2"><rect x="1" y="1" width="898" height="338" rx="18"/></clipPath>
+  </defs>
+  <style>
+    .sans { font-family: 'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Noto Sans CJK SC', sans-serif; }
+    .mono { font-family: 'SF Mono', 'JetBrains Mono', ui-monospace, 'Noto Sans Mono CJK SC', monospace; }
+    @keyframes dash { from { stroke-dashoffset: 0; } to { stroke-dashoffset: -36; } }
+    @keyframes dashBack { from { stroke-dashoffset: 0; } to { stroke-dashoffset: 48; } }
+    @keyframes halo { 0% { opacity: 0; transform: scale(.92); } 30% { opacity: .55; } 100% { opacity: 0; transform: scale(1.12); } }
+    @keyframes beacon { 0%,100% { opacity: .4; } 50% { opacity: 1; } }
+    @keyframes drift { from { transform: translateX(0); } to { transform: translateX(30px); } }
+    @keyframes travel { from { offset-distance: 0%; } to { offset-distance: 100%; } }
+    .flow { stroke-dasharray: 6 6; animation: dash 1.4s linear infinite; }
+    .back { stroke-dasharray: 8 8; animation: dashBack 2.2s linear infinite; }
+    .halo { transform-box: fill-box; transform-origin: center; animation: halo 5s ease-out infinite; }
+    .h0 { animation-delay: 0s; } .h1 { animation-delay: 1s; } .h2 { animation-delay: 2s; } .h3 { animation-delay: 3s; } .h4 { animation-delay: 4s; }
+    .grid { animation: drift 16s linear infinite; }
+    .live { animation: beacon 1.8s ease-in-out infinite; }
+    .pulse { offset-path: path('M798 196 L798 214 Q798 224 786 224 L114 224 Q102 224 102 214 L102 205'); animation: travel 6s linear infinite; }
+    @media (prefers-reduced-motion: reduce) { .flow,.back,.halo,.grid,.live,.pulse { animation: none; } }
+  </style>
+  <g clip-path="url(#frame2)">
+    <rect width="900" height="340" fill="url(#bg2)"/>
+    <g class="grid"><rect x="-30" y="0" width="960" height="340" fill="url(#grid2)"/></g>
+    <ellipse cx="140" cy="140" rx="260" ry="160" fill="url(#amb)"/>
+    <ellipse cx="800" cy="160" rx="240" ry="160" fill="url(#amb2)"/>
+    <rect x="120" y="0" width="660" height="2" fill="url(#edge2)"/>
+
+    <text class="sans" x="36" y="44" font-size="20" font-weight="700" letter-spacing="1" fill="#F1F5F9">智能组织「可衡量 + Looping」自迭代闭环</text>
+    <circle class="live" cx="790" cy="38" r="4" fill="#34D399"/>
+    <text class="mono" x="802" y="42" font-size="11" letter-spacing="1" fill="#6EE7B7">持续 Looping</text>
+
+    <g>
+      <circle class="halo h0" cx="102" cy="140" r="72" fill="none" stroke="#38BDF8" stroke-width="1.2" opacity="0"/>
+      <rect x="36" y="84" width="132" height="112" rx="16" fill="#0F172A" stroke="#1E293B" stroke-width="1.2"/>
+      <rect x="36" y="84" width="132" height="112" rx="16" fill="none" stroke="#38BDF8" stroke-opacity="0.35" stroke-width="1"/>
+      <rect x="80" y="84" width="44" height="2.5" rx="1.25" fill="#38BDF8"/>
+      <text class="mono" x="102" y="114" text-anchor="middle" font-size="12" letter-spacing="2" fill="#7DD3FC">01</text>
+      <text class="sans" x="102" y="146" text-anchor="middle" font-size="18" font-weight="700" letter-spacing="0.6" fill="#F1F5F9">任务 / Idea</text>
+      <line x1="72" y1="158" x2="132" y2="158" stroke="#1E293B"/>
+      <text class="sans" x="102" y="180" text-anchor="middle" font-size="13" fill="#94A3B8">高阶任务，端到端推进</text>
+    </g>
+    <g>
+      <circle class="halo h1" cx="276" cy="140" r="72" fill="none" stroke="#38BDF8" stroke-width="1.2" opacity="0"/>
+      <rect x="210" y="84" width="132" height="112" rx="16" fill="#0F172A" stroke="#1E293B" stroke-width="1.2"/>
+      <rect x="210" y="84" width="132" height="112" rx="16" fill="none" stroke="#38BDF8" stroke-opacity="0.35" stroke-width="1"/>
+      <rect x="254" y="84" width="44" height="2.5" rx="1.25" fill="#38BDF8"/>
+      <text class="mono" x="276" y="114" text-anchor="middle" font-size="12" letter-spacing="2" fill="#7DD3FC">02</text>
+      <text class="sans" x="276" y="146" text-anchor="middle" font-size="18" font-weight="700" letter-spacing="0.6" fill="#F1F5F9">A/B 实验</text>
+      <line x1="246" y1="158" x2="306" y2="158" stroke="#1E293B"/>
+      <text class="sans" x="276" y="180" text-anchor="middle" font-size="13" fill="#94A3B8">自治设计与对照</text>
+    </g>
+    <g>
+      <circle class="halo h2" cx="450" cy="140" r="72" fill="none" stroke="#A78BFA" stroke-width="1.2" opacity="0"/>
+      <rect x="384" y="84" width="132" height="112" rx="16" fill="#0F172A" stroke="#1E293B" stroke-width="1.2"/>
+      <rect x="384" y="84" width="132" height="112" rx="16" fill="none" stroke="#A78BFA" stroke-opacity="0.35" stroke-width="1"/>
+      <rect x="428" y="84" width="44" height="2.5" rx="1.25" fill="#A78BFA"/>
+      <text class="mono" x="450" y="114" text-anchor="middle" font-size="12" letter-spacing="2" fill="#C4B5FD">03</text>
+      <text class="sans" x="450" y="146" text-anchor="middle" font-size="18" font-weight="700" letter-spacing="0.6" fill="#F1F5F9">产物交付</text>
+      <line x1="420" y1="158" x2="480" y2="158" stroke="#1E293B"/>
+      <text class="sans" x="450" y="180" text-anchor="middle" font-size="13" fill="#94A3B8">产出可见结果</text>
+    </g>
+    <g>
+      <circle class="halo h3" cx="624" cy="140" r="72" fill="none" stroke="#A78BFA" stroke-width="1.2" opacity="0"/>
+      <rect x="558" y="84" width="132" height="112" rx="16" fill="#0F172A" stroke="#1E293B" stroke-width="1.2"/>
+      <rect x="558" y="84" width="132" height="112" rx="16" fill="none" stroke="#A78BFA" stroke-opacity="0.35" stroke-width="1"/>
+      <rect x="602" y="84" width="44" height="2.5" rx="1.25" fill="#A78BFA"/>
+      <text class="mono" x="624" y="114" text-anchor="middle" font-size="12" letter-spacing="2" fill="#C4B5FD">04</text>
+      <text class="sans" x="624" y="146" text-anchor="middle" font-size="18" font-weight="700" letter-spacing="0.6" fill="#F1F5F9">可衡量对比</text>
+      <line x1="594" y1="158" x2="654" y2="158" stroke="#1E293B"/>
+      <text class="sans" x="624" y="180" text-anchor="middle" font-size="13" fill="#94A3B8">看真实交付结果</text>
+    </g>
+    <g>
+      <circle class="halo h4" cx="798" cy="140" r="72" fill="none" stroke="#34D399" stroke-width="1.2" opacity="0"/>
+      <rect x="732" y="84" width="132" height="112" rx="16" fill="#0F172A" stroke="#1E293B" stroke-width="1.2"/>
+      <rect x="732" y="84" width="132" height="112" rx="16" fill="none" stroke="#34D399" stroke-opacity="0.35" stroke-width="1"/>
+      <rect x="776" y="84" width="44" height="2.5" rx="1.25" fill="#34D399"/>
+      <text class="mono" x="798" y="114" text-anchor="middle" font-size="12" letter-spacing="2" fill="#6EE7B7">05</text>
+      <text class="sans" x="798" y="146" text-anchor="middle" font-size="18" font-weight="700" letter-spacing="0.6" fill="#F1F5F9">沉淀 Skill</text>
+      <line x1="768" y1="158" x2="828" y2="158" stroke="#1E293B"/>
+      <text class="sans" x="798" y="180" text-anchor="middle" font-size="13" fill="#94A3B8">经验资产化，自迭代</text>
+    </g>
+    <line class="flow" x1="172" y1="140" x2="201" y2="140" stroke="#38BDF8" stroke-width="2" stroke-linecap="round"/>
+    <path d="M201 135 L208 140 L201 145" fill="none" stroke="#7DD3FC" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <line class="flow" x1="346" y1="140" x2="375" y2="140" stroke="#38BDF8" stroke-width="2" stroke-linecap="round"/>
+    <path d="M375 135 L382 140 L375 145" fill="none" stroke="#7DD3FC" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <line class="flow" x1="520" y1="140" x2="549" y2="140" stroke="#38BDF8" stroke-width="2" stroke-linecap="round"/>
+    <path d="M549 135 L556 140 L549 145" fill="none" stroke="#7DD3FC" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <line class="flow" x1="694" y1="140" x2="723" y2="140" stroke="#38BDF8" stroke-width="2" stroke-linecap="round"/>
+    <path d="M723 135 L730 140 L723 145" fill="none" stroke="#7DD3FC" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <!-- return loop -->
+    <path d="M798 196 L798 214 Q798 224 786 224 L114 224 Q102 224 102 214 L102 205" fill="none" stroke="#34D399" stroke-opacity="0.25" stroke-width="5" stroke-linecap="round"/>
+    <path class="back" d="M798 196 L798 214 Q798 224 786 224 L114 224 Q102 224 102 214 L102 205" fill="none" stroke="#34D399" stroke-width="2" stroke-linecap="round"/>
+    <path d="M97 205 L102 198 L107 205" fill="none" stroke="#6EE7B7" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle class="pulse" r="4.5" fill="#A7F3D0"/>
+    <circle class="pulse" r="9" fill="#34D399" opacity="0.25"/>
+    <rect x="310" y="213" width="280" height="22" rx="11" fill="#0B1220" stroke="#134E4A"/>
+    <text class="mono" x="450" y="228.5" text-anchor="middle" font-size="12" letter-spacing="0.5" fill="#6EE7B7">Looping 反馈 → 进入下一轮任务</text>
+
+    <!-- 组织进化三原则 -->
+    <g class="sans" font-size="13">
+      <rect x="36" y="240" width="262" height="26" rx="13" fill="#0F172A" stroke="#38BDF8" stroke-opacity="0.35"/>
+      <text x="167" y="257.5" text-anchor="middle"><tspan fill="#7DD3FC" font-weight="600">原则一</tspan><tspan fill="#CBD5E1"> · 打破岗位边界 · 以任务为单元</tspan></text>
+      <rect x="314" y="240" width="262" height="26" rx="13" fill="#0F172A" stroke="#A78BFA" stroke-opacity="0.35"/>
+      <text x="445" y="257.5" text-anchor="middle"><tspan fill="#C4B5FD" font-weight="600">原则二</tspan><tspan fill="#CBD5E1"> · 沉淀隐性知识 · 经验资产化</tspan></text>
+      <rect x="592" y="240" width="272" height="26" rx="13" fill="#0F172A" stroke="#34D399" stroke-opacity="0.35"/>
+      <text x="728" y="257.5" text-anchor="middle"><tspan fill="#6EE7B7" font-weight="600">原则三</tspan><tspan fill="#CBD5E1"> · 设计流程闭环 · 可衡量 Looping</tspan></text>
+    </g>
+
+    <!-- guardrail -->
+    <rect x="36" y="276" width="828" height="44" rx="12" fill="#0F172A" stroke="#1E293B"/>
+    <rect x="36" y="276" width="4" height="44" rx="2" fill="#FBBF24" opacity="0.85"/>
+    <text class="sans" x="58" y="303" font-size="14" fill="#FDE68A" font-weight="600">微调护栏</text>
+    <text class="sans" x="124" y="303" font-size="14" fill="#475569">·</text>
+    <text class="sans" x="138" y="303" font-size="14" fill="#CBD5E1">尊重人类注意力边界，小步微调，确保进化可控、可验证、可复用</text>
+    <text class="mono" x="846" y="303" text-anchor="end" font-size="13" fill="#FDE68A">每次 ≤ 2 个变量 / 流程</text>
+  </g>
+  <rect x="1" y="1" width="898" height="338" rx="18" fill="none" stroke="#1E293B" stroke-width="1.5"/>
+</svg>
