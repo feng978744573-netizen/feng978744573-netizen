@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 230" width="900" height="230" role="img" aria-label="组织进化三原则：打破岗位边界、沉淀隐性知识、设计流程闭环">
+  <title>组织进化三原则</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0B1020"/>
+      <stop offset="0.5" stop-color="#0F172A"/>
+      <stop offset="1" stop-color="#0B1020"/>
+    </linearGradient>
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M30 0H0V30" fill="none" stroke="#1E293B" stroke-width="1" opacity="0.7"/>
+    </pattern>
+    <linearGradient id="card" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#111A2E" stop-opacity="0.95"/>
+      <stop offset="1" stop-color="#0D1320" stop-opacity="0.95"/>
+    </linearGradient>
+    <clipPath id="frame"><rect x="1" y="1" width="898" height="228" rx="18"/></clipPath>
+  </defs>
+  <style>
+    .sans { font-family: 'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Noto Sans CJK SC', sans-serif; }
+    .mono { font-family: 'SF Mono', 'JetBrains Mono', ui-monospace, 'Noto Sans Mono CJK SC', monospace; }
+    @keyframes drift { from { transform: translateX(0); } to { transform: translateX(30px); } }
+    @keyframes glow { 0%,100% { opacity: 0; } 50% { opacity: .7; } }
+    @keyframes scan { 0% { transform: translateX(0); opacity: 0; } 15% { opacity: .95; } 85% { opacity: .95; } 100% { transform: translateX(358px); opacity: 0; } }
+    @keyframes dot { 0%,100% { opacity: .45; } 50% { opacity: 1; } }
+    @keyframes ring { 0% { r: 5; opacity: .9; } 100% { r: 16; opacity: 0; } }
+    .grid { animation: drift 16s linear infinite; }
+    .glow { animation: glow 4.5s ease-in-out infinite; }
+    .scan { animation: scan 4.5s ease-in-out infinite; }
+    .dot { animation: dot 2s ease-in-out infinite; }
+    .ring { animation: ring 2.4s ease-out infinite; }
+    .d1 { animation-delay: 1.5s; } .d2 { animation-delay: 3s; }
+    @media (prefers-reduced-motion: reduce) { .grid,.glow,.scan,.dot,.ring { animation: none; } }
+  </style>
+  <g clip-path="url(#frame)">
+    <rect width="900" height="230" fill="url(#bg)"/>
+    <g class="grid"><rect x="-30" y="0" width="960" height="230" fill="url(#grid)"/></g>
+    <g>
+      <rect class="glow d0" x="24" y="18" width="268" height="194" rx="16" fill="none" stroke="#38BDF8" stroke-width="1.6"/>
+      <rect x="24" y="18" width="268" height="194" rx="16" fill="url(#card)" stroke="#1E293B" stroke-width="1.2"/>
+      <clipPath id="clip01"><rect x="24" y="18" width="268" height="194" rx="16"/></clipPath>
+      <g clip-path="url(#clip01)">
+        <rect class="scan d0" x="-66" y="18" width="90" height="3" fill="#38BDF8" opacity="0.9"/>
+        <rect x="24" y="18" width="268" height="3" fill="#38BDF8" opacity="0.25"/>
+      </g>
+      <circle class="ring d0" cx="54" cy="60" r="6" fill="none" stroke="#38BDF8" stroke-width="1.2"/>
+      <circle class="dot d0" cx="54" cy="60" r="4.5" fill="#38BDF8"/>
+      <text class="sans" x="70" y="66" font-size="18" font-weight="700" fill="#F1F5F9"><tspan class="mono" font-size="14" fill="#7DD3FC" letter-spacing="1">01</tspan><tspan fill="#475569"> · </tspan>打破岗位边界</text>
+      <text class="sans" x="50" y="114" font-size="20" font-weight="600" fill="#7DD3FC">以任务（Task）为单元</text>
+      <line x1="50" y1="134" x2="266" y2="134" stroke="#1E293B"/>
+      <text class="sans" x="50" y="164" font-size="14" fill="#94A3B8">不按固定岗位打卡，</text>
+      <text class="sans" x="50" y="188" font-size="14" fill="#94A3B8">围绕高阶 Idea 端到端交付</text>
+    </g>
+    <g>
+      <rect class="glow d1" x="316" y="18" width="268" height="194" rx="16" fill="none" stroke="#A78BFA" stroke-width="1.6"/>
+      <rect x="316" y="18" width="268" height="194" rx="16" fill="url(#card)" stroke="#1E293B" stroke-width="1.2"/>
+      <clipPath id="clip02"><rect x="316" y="18" width="268" height="194" rx="16"/></clipPath>
+      <g clip-path="url(#clip02)">
+        <rect class="scan d1" x="226" y="18" width="90" height="3" fill="#A78BFA" opacity="0.9"/>
+        <rect x="316" y="18" width="268" height="3" fill="#A78BFA" opacity="0.25"/>
+      </g>
+      <circle class="ring d1" cx="346" cy="60" r="6" fill="none" stroke="#A78BFA" stroke-width="1.2"/>
+      <circle class="dot d1" cx="346" cy="60" r="4.5" fill="#A78BFA"/>
+      <text class="sans" x="362" y="66" font-size="18" font-weight="700" fill="#F1F5F9"><tspan class="mono" font-size="14" fill="#C4B5FD" letter-spacing="1">02</tspan><tspan fill="#475569"> · </tspan>沉淀隐性知识</text>
+      <text class="sans" x="342" y="114" font-size="20" font-weight="600" fill="#C4B5FD">把经验变成 Skill</text>
+      <line x1="342" y1="134" x2="558" y2="134" stroke="#1E293B"/>
+      <text class="sans" x="342" y="164" font-size="14" fill="#94A3B8">实验与踩坑显性化沉淀，</text>
+      <text class="sans" x="342" y="188" font-size="14" fill="#94A3B8">成为随时可调用的组织智能</text>
+    </g>
+    <g>
+      <rect class="glow d2" x="608" y="18" width="268" height="194" rx="16" fill="none" stroke="#34D399" stroke-width="1.6"/>
+      <rect x="608" y="18" width="268" height="194" rx="16" fill="url(#card)" stroke="#1E293B" stroke-width="1.2"/>
+      <clipPath id="clip03"><rect x="608" y="18" width="268" height="194" rx="16"/></clipPath>
+      <g clip-path="url(#clip03)">
+        <rect class="scan d2" x="518" y="18" width="90" height="3" fill="#34D399" opacity="0.9"/>
+        <rect x="608" y="18" width="268" height="3" fill="#34D399" opacity="0.25"/>
+      </g>
+      <circle class="ring d2" cx="638" cy="60" r="6" fill="none" stroke="#34D399" stroke-width="1.2"/>
+      <circle class="dot d2" cx="638" cy="60" r="4.5" fill="#34D399"/>
+      <text class="sans" x="654" y="66" font-size="18" font-weight="700" fill="#F1F5F9"><tspan class="mono" font-size="14" fill="#6EE7B7" letter-spacing="1">03</tspan><tspan fill="#475569"> · </tspan>设计流程闭环</text>
+      <text class="sans" x="634" y="114" font-size="20" font-weight="600" fill="#6EE7B7">可衡量 + Looping</text>
+      <line x1="634" y1="134" x2="850" y2="134" stroke="#1E293B"/>
+      <text class="sans" x="634" y="164" font-size="14" fill="#94A3B8">不拼空烧 Token，</text>
+      <text class="sans" x="634" y="188" font-size="14" fill="#94A3B8">用真实交付结果驱动持续自迭代</text>
+    </g>
+  </g>
+  <rect x="1" y="1" width="898" height="228" rx="18" fill="none" stroke="#1E293B" stroke-width="1.5"/>
+</svg>
